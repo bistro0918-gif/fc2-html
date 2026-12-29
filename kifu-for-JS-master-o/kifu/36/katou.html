@@ -1,0 +1,29 @@
+
+
+<!DOCTYPE html>
+<head>
+<meta charset="utf-8">
+<script src="http://www.nava21.ne.jp/~bistro/kifu-for-JS-master-o/src/jquery-3.2.1.min.js"></script>
+<link rel="stylesheet" type="text/css" href="http://www.nava21.ne.jp/~bistro/kifu-for-JS-master-o/css/kifuforjs.css">
+<script src="http://www.nava21.ne.jp/~bistro/kifu-for-JS-master-o/out/kifuforjs.js" charset="utf-8"></script>
+<script>
+var Kifu = require("Kifu");
+Kifu.settings={ImageDirectoryPath: "http://www.nava21.ne.jp/~bistro/kifu-for-JS-master-o/images"};
+</script>
+<style type="text/css">
+body {
+background-color: #FFFFFF;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+Kifu.load("katou.kif", "board1");
+</script>
+
+<div id="board1"></div>
+
+</body>
+</html>
